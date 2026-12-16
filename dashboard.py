@@ -42,6 +42,10 @@ warnings.filterwarnings('ignore')
 # 금융감독원 DART API 인증키
 # 한국은행 ECOS API 인증키
 # 미국 연준 FRED API 인증키
+KRX_API_KEY = os.environ.get('KRX_API_KEY', '')
+DART_API_KEY = os.environ.get('DART_API_KEY', '')
+BOK_ECOS_API_KEY = os.environ.get('BOK_ECOS_API_KEY', '')
+FRED_API_KEY = os.environ.get('FRED_API_KEY', '')
 
 # =========================================================================
 # ⚙️ [포트폴리오 분석 종목 및 자금시장 설정]
